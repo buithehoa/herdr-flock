@@ -6,6 +6,7 @@ Free-range mods and themes for [Herdr](https://herdr.dev).
 
 ```text
 herdr/
+├── keys.json
 ├── mods/
 │   └── theme-picker/
 └── themes/
