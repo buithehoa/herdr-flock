@@ -1,0 +1,17 @@
+{
+  "place": "none",
+  "title": "Theme picker",
+  "overlay": {
+    "kind": "dialog",
+    "width": 460
+  },
+  "palette": [
+    {
+      "title": "Theme picker",
+      "command": "mod.open",
+      "args": { "name": "theme-picker" },
+      "group": "App",
+      "words": "theme colors dark light sort search"
+    }
+  ]
+}
